@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML & CSS Selectors</title>
+  <style>
+    /* 1. Universal Selector: Targets every element */
+    * {
+      font-family: Arial, sans-serif;
+    }
+
+    /* 2. Element (Tag) Selector: Targets all <p> tags */
+    p {
+      color: #333333;
+    }
+
+    /* 3. ID Selector (#): Targets one unique element */
+    #main-header {
+      background-color: navy;
+      color: white;
+      padding: 10px;
+    }
+
+    /* 4. Class Selector (.): Targets multiple elements sharing a class */
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    /* 5. Group Selector (,): Applies the same style to multiple selectors */
+    h2, .note {
+      color: darkgreen;
+    }
+
+    /* 6. Descendant Selector (space): Targets <span> inside <div> */
+    div span {
+      text-decoration: underline;
+    }
+
+    /* 7. Attribute Selector ([]): Targets inputs with type="text" */
+    input[type="text"] {
+      border: 2px solid blue;
+    }
+
+    /* 8. Pseudo-class Selector (:): Targets an element on hover */
+    button:hover {
+      background-color: lightgray;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="main-header">Welcome to Selectors</h1>
+  
+  <h2>Subheading</h2>
+  <p>This is a standard paragraph styled by the element selector.</p>
+  <p class="highlight">This paragraph uses a reusable class selector.</p>
+  <p class="note">This shares styling with the h2 tag via a group selector.</p>
+
+  <div>
+    <span>This span is inside a div, so it gets underlined.</span>
+  </div>
+
+  <br>
+  <input type="text" placeholder="Styled by attribute">
+  <button>Hover over me</button>
+
+</body>
+</html>
